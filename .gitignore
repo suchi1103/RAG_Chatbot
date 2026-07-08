@@ -1,0 +1,20 @@
+# Streamlit API Secrets
+.streamlit/secrets.toml
+secrets.toml
+*.toml
+
+# Environment files
+.env
+.env*
+
+# Vector Databases (Catch all variant names)
+chroma_db/
+vector_store/
+chroma_index/
+data/
+
+# Environments & Cache
+venv/
+.myenv3.11/
+__pycache__/
+.vscode/
